@@ -7026,6 +7026,13 @@
   display: inline-block;
 }
 
+.Joy108_32x32_4 {
+  width: 32px;
+  height: 32px;
+  background-image: url(./src/svg/Joy108_32x32_4.svg);
+  display: inline-block;
+}
+
 .Joy110_32x32_4 {
   width: 32px;
   height: 32px;
@@ -9690,6 +9697,13 @@
   width: 16px;
   height: 16px;
   background-image: url(./src/svg/Mshtml32544_16x16_4.svg);
+  display: inline-block;
+}
+
+.Mshtml32544_32x32_4 {
+  width: 32px;
+  height: 32px;
+  background-image: url(./src/svg/Mshtml32544_32x32_4.svg);
   display: inline-block;
 }
 
