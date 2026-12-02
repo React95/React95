@@ -272,6 +272,8 @@ import { drvspace5Data, Drvspace5 } from './react/Drvspace5';
 import { drvspace6Data, Drvspace6 } from './react/Drvspace6';
 import { drvspace7Data, Drvspace7 } from './react/Drvspace7';
 import { drvspace8Data, Drvspace8 } from './react/Drvspace8';
+import { dxmasf500Data, Dxmasf500 } from './react/Dxmasf500';
+import { dxmasf501Data, Dxmasf501 } from './react/Dxmasf501';
 import { earthData, Earth } from './react/Earth';
 import { excel257Data, Excel257 } from './react/Excel257';
 import { excel258Data, Excel258 } from './react/Excel258';
@@ -594,6 +596,7 @@ import { justifyData, Justify } from './react/Justify';
 import { keyData, Key } from './react/Key';
 import { keyboardMouseData, KeyboardMouse } from './react/KeyboardMouse';
 import { keysData, Keys } from './react/Keys';
+import { l3codecx105Data, L3codecx105 } from './react/L3codecx105';
 import { leftData, Left } from './react/Left';
 import { lights100Data, Lights100 } from './react/Lights100';
 import { lights101Data, Lights101 } from './react/Lights101';
@@ -844,6 +847,29 @@ import { msacm11Data, Msacm11 } from './react/Msacm11';
 import { msacm12Data, Msacm12 } from './react/Msacm12';
 import { msacm13Data, Msacm13 } from './react/Msacm13';
 import { msawtAwtIconData, MsawtAwtIcon } from './react/MsawtAwtIcon';
+import { msdxm141Data, Msdxm141 } from './react/Msdxm141';
+import { msdxm209Data, Msdxm209 } from './react/Msdxm209';
+import { msdxm210Data, Msdxm210 } from './react/Msdxm210';
+import { msdxm313Data, Msdxm313 } from './react/Msdxm313';
+import { msdxm4053Data, Msdxm4053 } from './react/Msdxm4053';
+import { msdxm4054Data, Msdxm4054 } from './react/Msdxm4054';
+import { msdxm4055Data, Msdxm4055 } from './react/Msdxm4055';
+import { msdxm4056Data, Msdxm4056 } from './react/Msdxm4056';
+import { msdxm5206Data, Msdxm5206 } from './react/Msdxm5206';
+import { msdxm5214Data, Msdxm5214 } from './react/Msdxm5214';
+import { msdxm5215Data, Msdxm5215 } from './react/Msdxm5215';
+import { msdxm5216Data, Msdxm5216 } from './react/Msdxm5216';
+import { msdxm5217Data, Msdxm5217 } from './react/Msdxm5217';
+import { msdxm5218Data, Msdxm5218 } from './react/Msdxm5218';
+import { msdxm5219Data, Msdxm5219 } from './react/Msdxm5219';
+import { msdxm5220Data, Msdxm5220 } from './react/Msdxm5220';
+import { msdxm5221Data, Msdxm5221 } from './react/Msdxm5221';
+import { msdxm5222Data, Msdxm5222 } from './react/Msdxm5222';
+import { msdxm5292Data, Msdxm5292 } from './react/Msdxm5292';
+import { msdxm5293Data, Msdxm5293 } from './react/Msdxm5293';
+import { msdxm5294Data, Msdxm5294 } from './react/Msdxm5294';
+import { msdxm5295Data, Msdxm5295 } from './react/Msdxm5295';
+import { msdxm5296Data, Msdxm5296 } from './react/Msdxm5296';
 import { msfs321951Data, Msfs321951 } from './react/Msfs321951';
 import { mshearts1Data, Mshearts1 } from './react/Mshearts1';
 import { mshtml2661Data, Mshtml2661 } from './react/Mshtml2661';
@@ -885,6 +911,34 @@ import { msnstart100Data, Msnstart100 } from './react/Msnstart100';
 import { msnstart110Data, Msnstart110 } from './react/Msnstart110';
 import { msnstart120Data, Msnstart120 } from './react/Msnstart120';
 import { msnsvc3000Data, Msnsvc3000 } from './react/Msnsvc3000';
+import { mso5enu102Data, Mso5enu102 } from './react/Mso5enu102';
+import { mso5enu103Data, Mso5enu103 } from './react/Mso5enu103';
+import { mso5enu108Data, Mso5enu108 } from './react/Mso5enu108';
+import { mso5enu110Data, Mso5enu110 } from './react/Mso5enu110';
+import { mso5enu1101Data, Mso5enu1101 } from './react/Mso5enu1101';
+import { mso5enu1102Data, Mso5enu1102 } from './react/Mso5enu1102';
+import { mso5enu1103Data, Mso5enu1103 } from './react/Mso5enu1103';
+import { mso5enu1104Data, Mso5enu1104 } from './react/Mso5enu1104';
+import { mso5enu1105Data, Mso5enu1105 } from './react/Mso5enu1105';
+import { mso5enu1106Data, Mso5enu1106 } from './react/Mso5enu1106';
+import { mso5enu1107Data, Mso5enu1107 } from './react/Mso5enu1107';
+import { mso5enu1108Data, Mso5enu1108 } from './react/Mso5enu1108';
+import { mso5enu1109Data, Mso5enu1109 } from './react/Mso5enu1109';
+import { mso5enu1110Data, Mso5enu1110 } from './react/Mso5enu1110';
+import { mso5enu1111Data, Mso5enu1111 } from './react/Mso5enu1111';
+import { mso5enu1201Data, Mso5enu1201 } from './react/Mso5enu1201';
+import { mso5enu1202Data, Mso5enu1202 } from './react/Mso5enu1202';
+import { mso5enu1203Data, Mso5enu1203 } from './react/Mso5enu1203';
+import { mso5enu1204Data, Mso5enu1204 } from './react/Mso5enu1204';
+import { mso5enu1205Data, Mso5enu1205 } from './react/Mso5enu1205';
+import { mso5enu1206Data, Mso5enu1206 } from './react/Mso5enu1206';
+import { mso5enu1207Data, Mso5enu1207 } from './react/Mso5enu1207';
+import { mso5enu1208Data, Mso5enu1208 } from './react/Mso5enu1208';
+import { mso5enu1209Data, Mso5enu1209 } from './react/Mso5enu1209';
+import { mso5enu1210Data, Mso5enu1210 } from './react/Mso5enu1210';
+import { mso5enu1211Data, Mso5enu1211 } from './react/Mso5enu1211';
+import { mso5enu1997Data, Mso5enu1997 } from './react/Mso5enu1997';
+import { mso5enu1999Data, Mso5enu1999 } from './react/Mso5enu1999';
 import { msoffice10Data, Msoffice10 } from './react/Msoffice10';
 import { msoffice11Data, Msoffice11 } from './react/Msoffice11';
 import { msoffice12Data, Msoffice12 } from './react/Msoffice12';
@@ -965,6 +1019,13 @@ import { oiui400ImgstampData, Oiui400Imgstamp } from './react/Oiui400Imgstamp';
 import { oiui400TextstampData, Oiui400Textstamp } from './react/Oiui400Textstamp';
 import { ole328Data, Ole328 } from './react/Ole328';
 import { openData, Open } from './react/Open';
+import { openenu181Data, Openenu181 } from './react/Openenu181';
+import { openenu182Data, Openenu182 } from './react/Openenu182';
+import { openenu184Data, Openenu184 } from './react/Openenu184';
+import { openenu188Data, Openenu188 } from './react/Openenu188';
+import { openenu191Data, Openenu191 } from './react/Openenu191';
+import { openenu192Data, Openenu192 } from './react/Openenu192';
+import { openenu193Data, Openenu193 } from './react/Openenu193';
 import { optional3000Data, Optional3000 } from './react/Optional3000';
 import { orderAsData, OrderAs } from './react/OrderAs';
 import { orderDsData, OrderDs } from './react/OrderDs';
@@ -1346,6 +1407,7 @@ import { sndvol32304Data, Sndvol32304 } from './react/Sndvol32304';
 import { sol1Data, Sol1 } from './react/Sol1';
 import { spellchkData, Spellchk } from './react/Spellchk';
 import { starData, Star } from './react/Star';
+import { strmdll353Data, Strmdll353 } from './react/Strmdll353';
 import { svrworldData, Svrworld } from './react/Svrworld';
 import { swinst53000Data, Swinst53000 } from './react/Swinst53000';
 import { syncui120Data, Syncui120 } from './react/Syncui120';
@@ -2963,6 +3025,16 @@ export const icons = [
     variants: drvspace8Data,
   },
   {
+    componentName: "Dxmasf500",
+    component: Dxmasf500,
+    variants: dxmasf500Data,
+  },
+  {
+    componentName: "Dxmasf501",
+    component: Dxmasf501,
+    variants: dxmasf501Data,
+  },
+  {
     componentName: "Earth",
     component: Earth,
     variants: earthData,
@@ -4573,6 +4645,11 @@ export const icons = [
     variants: keysData,
   },
   {
+    componentName: "L3codecx105",
+    component: L3codecx105,
+    variants: l3codecx105Data,
+  },
+  {
     componentName: "Left",
     component: Left,
     variants: leftData,
@@ -5823,6 +5900,121 @@ export const icons = [
     variants: msawtAwtIconData,
   },
   {
+    componentName: "Msdxm141",
+    component: Msdxm141,
+    variants: msdxm141Data,
+  },
+  {
+    componentName: "Msdxm209",
+    component: Msdxm209,
+    variants: msdxm209Data,
+  },
+  {
+    componentName: "Msdxm210",
+    component: Msdxm210,
+    variants: msdxm210Data,
+  },
+  {
+    componentName: "Msdxm313",
+    component: Msdxm313,
+    variants: msdxm313Data,
+  },
+  {
+    componentName: "Msdxm4053",
+    component: Msdxm4053,
+    variants: msdxm4053Data,
+  },
+  {
+    componentName: "Msdxm4054",
+    component: Msdxm4054,
+    variants: msdxm4054Data,
+  },
+  {
+    componentName: "Msdxm4055",
+    component: Msdxm4055,
+    variants: msdxm4055Data,
+  },
+  {
+    componentName: "Msdxm4056",
+    component: Msdxm4056,
+    variants: msdxm4056Data,
+  },
+  {
+    componentName: "Msdxm5206",
+    component: Msdxm5206,
+    variants: msdxm5206Data,
+  },
+  {
+    componentName: "Msdxm5214",
+    component: Msdxm5214,
+    variants: msdxm5214Data,
+  },
+  {
+    componentName: "Msdxm5215",
+    component: Msdxm5215,
+    variants: msdxm5215Data,
+  },
+  {
+    componentName: "Msdxm5216",
+    component: Msdxm5216,
+    variants: msdxm5216Data,
+  },
+  {
+    componentName: "Msdxm5217",
+    component: Msdxm5217,
+    variants: msdxm5217Data,
+  },
+  {
+    componentName: "Msdxm5218",
+    component: Msdxm5218,
+    variants: msdxm5218Data,
+  },
+  {
+    componentName: "Msdxm5219",
+    component: Msdxm5219,
+    variants: msdxm5219Data,
+  },
+  {
+    componentName: "Msdxm5220",
+    component: Msdxm5220,
+    variants: msdxm5220Data,
+  },
+  {
+    componentName: "Msdxm5221",
+    component: Msdxm5221,
+    variants: msdxm5221Data,
+  },
+  {
+    componentName: "Msdxm5222",
+    component: Msdxm5222,
+    variants: msdxm5222Data,
+  },
+  {
+    componentName: "Msdxm5292",
+    component: Msdxm5292,
+    variants: msdxm5292Data,
+  },
+  {
+    componentName: "Msdxm5293",
+    component: Msdxm5293,
+    variants: msdxm5293Data,
+  },
+  {
+    componentName: "Msdxm5294",
+    component: Msdxm5294,
+    variants: msdxm5294Data,
+  },
+  {
+    componentName: "Msdxm5295",
+    component: Msdxm5295,
+    variants: msdxm5295Data,
+  },
+  {
+    componentName: "Msdxm5296",
+    component: Msdxm5296,
+    variants: msdxm5296Data,
+  },
+  {
     componentName: "Msfs321951",
     component: Msfs321951,
     variants: msfs321951Data,
@@ -6026,6 +6218,146 @@ export const icons = [
     componentName: "Msnsvc3000",
     component: Msnsvc3000,
     variants: msnsvc3000Data,
+  },
+  {
+    componentName: "Mso5enu102",
+    component: Mso5enu102,
+    variants: mso5enu102Data,
+  },
+  {
+    componentName: "Mso5enu103",
+    component: Mso5enu103,
+    variants: mso5enu103Data,
+  },
+  {
+    componentName: "Mso5enu108",
+    component: Mso5enu108,
+    variants: mso5enu108Data,
+  },
+  {
+    componentName: "Mso5enu110",
+    component: Mso5enu110,
+    variants: mso5enu110Data,
+  },
+  {
+    componentName: "Mso5enu1101",
+    component: Mso5enu1101,
+    variants: mso5enu1101Data,
+  },
+  {
+    componentName: "Mso5enu1102",
+    component: Mso5enu1102,
+    variants: mso5enu1102Data,
+  },
+  {
+    componentName: "Mso5enu1103",
+    component: Mso5enu1103,
+    variants: mso5enu1103Data,
+  },
+  {
+    componentName: "Mso5enu1104",
+    component: Mso5enu1104,
+    variants: mso5enu1104Data,
+  },
+  {
+    componentName: "Mso5enu1105",
+    component: Mso5enu1105,
+    variants: mso5enu1105Data,
+  },
+  {
+    componentName: "Mso5enu1106",
+    component: Mso5enu1106,
+    variants: mso5enu1106Data,
+  },
+  {
+    componentName: "Mso5enu1107",
+    component: Mso5enu1107,
+    variants: mso5enu1107Data,
+  },
+  {
+    componentName: "Mso5enu1108",
+    component: Mso5enu1108,
+    variants: mso5enu1108Data,
+  },
+  {
+    componentName: "Mso5enu1109",
+    component: Mso5enu1109,
+    variants: mso5enu1109Data,
+  },
+  {
+    componentName: "Mso5enu1110",
+    component: Mso5enu1110,
+    variants: mso5enu1110Data,
+  },
+  {
+    componentName: "Mso5enu1111",
+    component: Mso5enu1111,
+    variants: mso5enu1111Data,
+  },
+  {
+    componentName: "Mso5enu1201",
+    component: Mso5enu1201,
+    variants: mso5enu1201Data,
+  },
+  {
+    componentName: "Mso5enu1202",
+    component: Mso5enu1202,
+    variants: mso5enu1202Data,
+  },
+  {
+    componentName: "Mso5enu1203",
+    component: Mso5enu1203,
+    variants: mso5enu1203Data,
+  },
+  {
+    componentName: "Mso5enu1204",
+    component: Mso5enu1204,
+    variants: mso5enu1204Data,
+  },
+  {
+    componentName: "Mso5enu1205",
+    component: Mso5enu1205,
+    variants: mso5enu1205Data,
+  },
+  {
+    componentName: "Mso5enu1206",
+    component: Mso5enu1206,
+    variants: mso5enu1206Data,
+  },
+  {
+    componentName: "Mso5enu1207",
+    component: Mso5enu1207,
+    variants: mso5enu1207Data,
+  },
+  {
+    componentName: "Mso5enu1208",
+    component: Mso5enu1208,
+    variants: mso5enu1208Data,
+  },
+  {
+    componentName: "Mso5enu1209",
+    component: Mso5enu1209,
+    variants: mso5enu1209Data,
+  },
+  {
+    componentName: "Mso5enu1210",
+    component: Mso5enu1210,
+    variants: mso5enu1210Data,
+  },
+  {
+    componentName: "Mso5enu1211",
+    component: Mso5enu1211,
+    variants: mso5enu1211Data,
+  },
+  {
+    componentName: "Mso5enu1997",
+    component: Mso5enu1997,
+    variants: mso5enu1997Data,
+  },
+  {
+    componentName: "Mso5enu1999",
+    component: Mso5enu1999,
+    variants: mso5enu1999Data,
   },
   {
     componentName: "Msoffice10",
@@ -6426,6 +6758,41 @@ export const icons = [
     componentName: "Open",
     component: Open,
     variants: openData,
+  },
+  {
+    componentName: "Openenu181",
+    component: Openenu181,
+    variants: openenu181Data,
+  },
+  {
+    componentName: "Openenu182",
+    component: Openenu182,
+    variants: openenu182Data,
+  },
+  {
+    componentName: "Openenu184",
+    component: Openenu184,
+    variants: openenu184Data,
+  },
+  {
+    componentName: "Openenu188",
+    component: Openenu188,
+    variants: openenu188Data,
+  },
+  {
+    componentName: "Openenu191",
+    component: Openenu191,
+    variants: openenu191Data,
+  },
+  {
+    componentName: "Openenu192",
+    component: Openenu192,
+    variants: openenu192Data,
+  },
+  {
+    componentName: "Openenu193",
+    component: Openenu193,
+    variants: openenu193Data,
   },
   {
     componentName: "Optional3000",
@@ -8331,6 +8698,11 @@ export const icons = [
     componentName: "Star",
     component: Star,
     variants: starData,
+  },
+  {
+    componentName: "Strmdll353",
+    component: Strmdll353,
+    variants: strmdll353Data,
   },
   {
     componentName: "Svrworld",
