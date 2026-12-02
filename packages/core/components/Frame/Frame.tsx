@@ -34,6 +34,8 @@ type FixedForwardRef = <T, P = object>(
 
 export const fixedForwardRef = forwardRef as FixedForwardRef;
 
+// mapped so the emitted .d.ts keeps the name FrameProps instead of inlining
+// a rainbow-sprinkles internal type
 export type FrameProps = { [K in keyof Sprinkles]: Sprinkles[K] };
 
 const FrameComponent = <TAs extends As>(
