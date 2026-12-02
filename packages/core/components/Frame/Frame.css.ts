@@ -12,7 +12,7 @@ import {
   text,
   zIndices,
 } from './props';
-import type { SprinklesFn } from 'rainbow-sprinkles/createRuntimeFn';
+import type { SprinklesFn } from 'rainbow-sprinkles';
 
 const displayAndBoxModelAtomicProps = defineProperties({
   dynamicProperties: displayAndBoxModel,

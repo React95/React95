@@ -34,7 +34,7 @@ type FixedForwardRef = <T, P = object>(
 
 export const fixedForwardRef = forwardRef as FixedForwardRef;
 
-export type FrameProps = Sprinkles;
+export type FrameProps = { [K in keyof Sprinkles]: Sprinkles[K] };
 
 const FrameComponent = <TAs extends As>(
   props: Polymorphic<TAs, FrameProps>,
