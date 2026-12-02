@@ -50,7 +50,7 @@ If you'd like to help us out with the project, we welcome contributions of all t
 - [Michal Hajlasz's website with Synth and Visualizer](https://michalh.vercel.app/)
 - [Xqyet's personal website](https://xqyet.dev/)
 - [Playground 95](https://playground-95.vercel.app/)
-- [CLD/OS - a browser desktop for Debian-based hosts](https://github.com/QueenDekim/CLD-OS)
+- [CLD/OS - a browser desktop for Debian-based hosts](https://github.com/QueenDekim/CLD-OS) | [[Demo]](https://demo.dekimdev.ru)
 
 ## Contributors
 
