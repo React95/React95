@@ -1,3 +1,13 @@
+## 10.4.9 (2026-12-02)
+
+### 🩹 Fixes
+
+- **core:** start Tabs on the first tab that isn't disabled ([4274718c](https://github.com/React95/React95/commit/4274718c))
+
+### ❤️ Thank You
+
+- parthchilwerwar @parthchilwerwar
+
 ## 10.4.8 (2026-11-23)
 
 ### 🧱 Updated Dependencies
