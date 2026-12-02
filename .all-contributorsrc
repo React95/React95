@@ -562,6 +562,15 @@
         "code",
         "a11y"
       ]
+    },
+    {
+      "login": "QueenDekim",
+      "name": "Victor Collins",
+      "avatar_url": "https://avatars.githubusercontent.com/u/85904783?v=4",
+      "profile": "https://dekimdev.ru",
+      "contributions": [
+        "doc"
+      ]
     }
   ],
   "skipCi": true,
