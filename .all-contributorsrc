@@ -571,6 +571,15 @@
       "contributions": [
         "doc"
       ]
+    },
+    {
+      "login": "yashh1323",
+      "name": "Yash Kashyap",
+      "avatar_url": "https://avatars.githubusercontent.com/u/183808659?v=4",
+      "profile": "https://yashh.is-a.dev",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "skipCi": true,
