@@ -581,6 +581,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "moamen-ui",
+      "name": "Moamen Abdulraouf",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23304602?v=4",
+      "profile": "https://github.com/moamen-ui",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "skipCi": true,
