@@ -1,4 +1,5 @@
 import { forwardRef, useEffect } from 'react';
+import type { ForwardRefExoticComponent, RefAttributes } from 'react';
 import { User2, User3, User4, User5 } from '@react95/icons';
 import * as styles from './Alert.css';
 
@@ -35,7 +36,9 @@ export type AlertProps = ModalProps & {
   type?: AlertType;
 };
 
-export const Alert = forwardRef<HTMLDivElement, AlertProps>(
+export const Alert: ForwardRefExoticComponent<
+  AlertProps & RefAttributes<HTMLDivElement>
+> = forwardRef<HTMLDivElement, AlertProps>(
   (
     { type = 'error', message, hasSound = false, dragOptions, ...rest },
     ref,
