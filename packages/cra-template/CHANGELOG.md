@@ -1,3 +1,9 @@
+## 0.2.30 (2026-12-03)
+
+### 🧱 Updated Dependencies
+
+- Updated @react95/core to 10.4.10
+
 ## 0.2.29 (2026-12-02)
 
 ### 🧱 Updated Dependencies

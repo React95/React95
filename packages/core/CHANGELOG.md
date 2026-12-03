@@ -1,3 +1,17 @@
+## 10.4.10 (2026-12-03)
+
+### 🩹 Fixes
+
+- **core:** stop emitting rainbow-sprinkles internal type paths ([d1e9e225](https://github.com/React95/React95/commit/d1e9e225))
+
+### 🧱 Updated Dependencies
+
+- Updated @react95/icons to 2.15.0
+
+### ❤️ Thank You
+
+- Moamen @moamen-ui
+
 ## 10.4.9 (2026-12-02)
 
 ### 🩹 Fixes

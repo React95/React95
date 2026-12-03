@@ -1,3 +1,13 @@
+## 2.15.0 (2026-12-03)
+
+### 🚀 Features
+
+- **icons:** add Windows system icons ([24791801](https://github.com/React95/React95/commit/24791801))
+
+### ❤️ Thank You
+
+- ggdaltoso @ggdaltoso
+
 ## 2.14.0 (2026-11-23)
 
 ### 🚀 Features
