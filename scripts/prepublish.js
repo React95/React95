@@ -24,6 +24,67 @@ const copyFile = file => {
   return file;
 };
 
+const createEsmDeclarations = types => {
+  const declarationPath = path.resolve(outDir, types);
+  const dir = path.dirname(declarationPath);
+  const name = path.basename(declarationPath);
+  const files = fs
+    .readdirSync(dir)
+    .filter(file =>
+      name === '*.d.ts' ? file.endsWith('.d.ts') : file === name,
+    );
+
+  if (files.length === 0) {
+    throw new Error(`No emitted declarations match ${types}`);
+  }
+
+  // Core's JavaScript entry points expose named exports.
+  for (const file of files) {
+    const baseName = file.slice(0, -'.d.ts'.length);
+    const specifier = JSON.stringify(`./${baseName}.js`);
+
+    fs.writeFileSync(
+      path.join(dir, `${baseName}.d.mts`),
+      `export * from ${specifier};\n`,
+    );
+  }
+
+  return types.replace(/\.d\.ts$/, '.d.mts');
+};
+
+const createCoreExports = exports => {
+  return Object.fromEntries(
+    Object.entries(exports).map(([name, entry]) => {
+      const { types, import: esm, require: cjs, ...conditions } = entry;
+      const esmRuntime = typeof esm === 'string' ? esm : esm?.default;
+      const cjsRuntime = typeof cjs === 'string' ? cjs : cjs?.default;
+      const esmTypes = types ?? esm?.types;
+      const cjsTypes = types ?? cjs?.types;
+
+      if (
+        !esmRuntime?.endsWith('.mjs') ||
+        !cjsRuntime?.endsWith('.cjs') ||
+        !esmTypes?.endsWith('.d.ts') ||
+        !cjsTypes
+      ) {
+        return [name, entry];
+      }
+
+      return [
+        name,
+        {
+          ...conditions,
+          import: {
+            types: createEsmDeclarations(esmTypes),
+            default: esmRuntime,
+          },
+          require: { types: cjsTypes, default: cjsRuntime },
+        },
+      ];
+    }),
+  );
+};
+
 const createPackageJson = () => {
   const {
     scripts,
@@ -41,6 +102,10 @@ const createPackageJson = () => {
     module: esm,
     private: false,
     ...(args.types && { types: 'types/index.d.ts' }),
+    ...(args.types &&
+      pkg.name === '@react95/core' && {
+        exports: createCoreExports(pkg.exports),
+      }),
   };
 
   const buildPath = path.resolve(`${outDir}/package.json`);
