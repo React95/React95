@@ -1,3 +1,17 @@
+## 2.16.0 (2026-12-04)
+
+### 🚀 Features
+
+- **icons:** add Office and media system icons ([aeacc83e](https://github.com/React95/React95/commit/aeacc83e))
+
+### 🩹 Fixes
+
+- **icons:** add the missing 32x32 variant of Joy108 and Mshtml32544 ([4aa1b589](https://github.com/React95/React95/commit/4aa1b589))
+
+### ❤️ Thank You
+
+- ggdaltoso @ggdaltoso
+
 ## 2.15.0 (2026-12-03)
 
 ### 🚀 Features

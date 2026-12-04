@@ -1,3 +1,9 @@
+## 10.4.11 (2026-12-04)
+
+### 🧱 Updated Dependencies
+
+- Updated @react95/icons to 2.16.0
+
 ## 10.4.10 (2026-12-03)
 
 ### 🩹 Fixes
