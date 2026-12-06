@@ -54,13 +54,14 @@ export default {
     // whose props come from React or Frame types showed no props at all
     reactDocgen: 'react-docgen-typescript',
     reactDocgenTypescriptOptions: {
+      tsconfigPath: join(import.meta.dirname, '../tsconfig.json'),
       shouldExtractLiteralValuesFromEnum: true,
       shouldRemoveUndefinedFromOptional: true,
       propFilter,
       // only our components need docgen. Otherwise it also goes through every
       // .tsx Vite loads (~975 icons from @react95/icons, Clippy, decorators)
       // and warns that each one is outside the TypeScript project
-      include: [join(import.meta.dirname, '../components/**/*.tsx')],
+      include: ['components/**/*.tsx', '../screensavers/src/**/*.tsx'],
     },
   },
   features: {
