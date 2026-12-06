@@ -6,6 +6,12 @@
     "declaration": false,
     "types": ["@testing-library/jest-dom"]
   },
-  "include": ["components", "stories", "types", "../../types"],
+  "include": [
+    "components",
+    "stories",
+    "types",
+    "../screensavers/src",
+    "../../types"
+  ],
   "exclude": ["node_modules"]
 }

@@ -1,0 +1,12 @@
+{
+  "images": [
+    "maze-wall",
+    "maze-floor",
+    "maze-ceiling",
+    "maze-globe",
+    "maze-start",
+    "maze-exit",
+    "maze-rat",
+    "maze-opengl"
+  ]
+}
