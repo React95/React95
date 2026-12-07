@@ -86,6 +86,7 @@ import { boldData, Bold } from './react/Bold';
 import { bookmarkData, Bookmark } from './react/Bookmark';
 import { brushData, Brush } from './react/Brush';
 import { bulbData, Bulb } from './react/Bulb';
+import { bulletsData, Bullets } from './react/Bullets';
 import { cachevu100Data, Cachevu100 } from './react/Cachevu100';
 import { calcScData, CalcSc } from './react/CalcSc';
 import { calculatorData, Calculator } from './react/Calculator';
@@ -112,6 +113,7 @@ import { cdfviewLogogleamData, CdfviewLogogleam } from './react/CdfviewLogogleam
 import { cdplayer107Data, Cdplayer107 } from './react/Cdplayer107';
 import { cdplayer110Data, Cdplayer110 } from './react/Cdplayer110';
 import { cdplayer114Data, Cdplayer114 } from './react/Cdplayer114';
+import { centerData, Center } from './react/Center';
 import { centreData, Centre } from './react/Centre';
 import { channelscreensaver100Data, Channelscreensaver100 } from './react/Channelscreensaver100';
 import { channelscreensaver257Data, Channelscreensaver257 } from './react/Channelscreensaver257';
@@ -120,6 +122,7 @@ import { chatshow3000Data, Chatshow3000 } from './react/Chatshow3000';
 import { circleData, Circle } from './react/Circle';
 import { closeData, Close } from './react/Close';
 import { cmpagent223Data, Cmpagent223 } from './react/Cmpagent223';
+import { colorData, Color } from './react/Color';
 import { columnsData, Columns } from './react/Columns';
 import { comctl32150Data, Comctl32150 } from './react/Comctl32150';
 import { comdlg32528Data, Comdlg32528 } from './react/Comdlg32528';
@@ -233,6 +236,7 @@ import { d3PipesIdAppData, D3PipesIdApp } from './react/D3PipesIdApp';
 import { d3Text100Data, D3Text100 } from './react/D3Text100';
 import { data16Data, Data16 } from './react/Data16';
 import { dateData, Date } from './react/Date';
+import { dateTimeData, DateTime } from './react/DateTime';
 import { defragData, Defrag } from './react/Defrag';
 import { defrag1Data, Defrag1 } from './react/Defrag1';
 import { defrag2Data, Defrag2 } from './react/Defrag2';
@@ -326,6 +330,7 @@ import { filesData, Files } from './react/Files';
 import { filexfer128Data, Filexfer128 } from './react/Filexfer128';
 import { filexfer129Data, Filexfer129 } from './react/Filexfer129';
 import { filexfer130Data, Filexfer130 } from './react/Filexfer130';
+import { findData, Find } from './react/Find';
 import { findArrData, FindArr } from './react/FindArr';
 import { findDc2Data, FindDc2 } from './react/FindDc2';
 import { findDocData, FindDoc } from './react/FindDoc';
@@ -1112,6 +1117,7 @@ import { ppintl18181Data, Ppintl18181 } from './react/Ppintl18181';
 import { pptview98Data, Pptview98 } from './react/Pptview98';
 import { printData, Print } from './react/Print';
 import { print2Data, Print2 } from './react/Print2';
+import { printPreviewData, PrintPreview } from './react/PrintPreview';
 import { printerData, Printer } from './react/Printer';
 import { printerCalendarData, PrinterCalendar } from './react/PrinterCalendar';
 import { printerDriveData, PrinterDrive } from './react/PrinterDrive';
@@ -1474,6 +1480,7 @@ import { tssoft3210Data, Tssoft3210 } from './react/Tssoft3210';
 import { twunk32TwunkIconData, Twunk32TwunkIcon } from './react/Twunk32TwunkIcon';
 import { ulclient1002Data, Ulclient1002 } from './react/Ulclient1002';
 import { ulclient1235Data, Ulclient1235 } from './react/Ulclient1235';
+import { underlineData, Underline } from './react/Underline';
 import { underlneData, Underlne } from './react/Underlne';
 import { undoData, Undo } from './react/Undo';
 import { uninst1000Data, Uninst1000 } from './react/Uninst1000';
@@ -2095,6 +2102,11 @@ export const icons = [
     variants: bulbData,
   },
   {
+    componentName: "Bullets",
+    component: Bullets,
+    variants: bulletsData,
+  },
+  {
     componentName: "Cachevu100",
     component: Cachevu100,
     variants: cachevu100Data,
@@ -2225,6 +2237,11 @@ export const icons = [
     variants: cdplayer114Data,
   },
   {
+    componentName: "Center",
+    component: Center,
+    variants: centerData,
+  },
+  {
     componentName: "Centre",
     component: Centre,
     variants: centreData,
@@ -2263,6 +2280,11 @@ export const icons = [
     componentName: "Cmpagent223",
     component: Cmpagent223,
     variants: cmpagent223Data,
+  },
+  {
+    componentName: "Color",
+    component: Color,
+    variants: colorData,
   },
   {
     componentName: "Columns",
@@ -2830,6 +2852,11 @@ export const icons = [
     variants: dateData,
   },
   {
+    componentName: "DateTime",
+    component: DateTime,
+    variants: dateTimeData,
+  },
+  {
     componentName: "Defrag",
     component: Defrag,
     variants: defragData,
@@ -3293,6 +3320,11 @@ export const icons = [
     componentName: "Filexfer130",
     component: Filexfer130,
     variants: filexfer130Data,
+  },
+  {
+    componentName: "Find",
+    component: Find,
+    variants: findData,
   },
   {
     componentName: "FindArr",
@@ -7225,6 +7257,11 @@ export const icons = [
     variants: print2Data,
   },
   {
+    componentName: "PrintPreview",
+    component: PrintPreview,
+    variants: printPreviewData,
+  },
+  {
     componentName: "Printer",
     component: Printer,
     variants: printerData,
@@ -9033,6 +9070,11 @@ export const icons = [
     componentName: "Ulclient1235",
     component: Ulclient1235,
     variants: ulclient1235Data,
+  },
+  {
+    componentName: "Underline",
+    component: Underline,
+    variants: underlineData,
   },
   {
     componentName: "Underlne",
