@@ -599,8 +599,13 @@ const onlineServices: IconName[] = [
 export const OnlineServices = groupStory('Online Services', onlineServices);
 
 const accessories: IconName[] = [
+  'Bullets',
+  'Center',
+  'Color',
+  'DateTime',
   'Dxmasf500',
   'Dxmasf501',
+  'Find',
   'Hticons101',
   'Hticons102',
   'Hticons103',
@@ -650,8 +655,10 @@ const accessories: IconName[] = [
   'Mspaint115',
   'Mspaint116',
   'Mspaint117',
+  'PrintPreview',
   'ScanpstScanpstIcon',
   'Strmdll353',
+  'Underline',
   'Wmsui323911',
   'Wordpad128',
   'Wordpad154',
