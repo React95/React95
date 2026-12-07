@@ -880,6 +880,20 @@
   display: inline-block;
 }
 
+.Bullets_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/Bullets_16x16_4.svg);
+  display: inline-block;
+}
+
+.Bullets_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/Bullets_24x24_4.svg);
+  display: inline-block;
+}
+
 .Cachevu100_32x32_4 {
   width: 32px;
   height: 32px;
@@ -1237,6 +1251,20 @@
   display: inline-block;
 }
 
+.Center_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/Center_16x16_4.svg);
+  display: inline-block;
+}
+
+.Center_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/Center_24x24_4.svg);
+  display: inline-block;
+}
+
 .Centre_16x16_4 {
   width: 16px;
   height: 16px;
@@ -1325,6 +1353,20 @@
   width: 16px;
   height: 16px;
   background-image: url(./src/svg/Cmpagent223_16x16_4.svg);
+  display: inline-block;
+}
+
+.Color_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/Color_16x16_4.svg);
+  display: inline-block;
+}
+
+.Color_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/Color_24x24_4.svg);
   display: inline-block;
 }
 
@@ -3001,6 +3043,20 @@
   display: inline-block;
 }
 
+.DateTime_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/DateTime_16x16_4.svg);
+  display: inline-block;
+}
+
+.DateTime_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/DateTime_24x24_4.svg);
+  display: inline-block;
+}
+
 .Defrag_32x32_4 {
   width: 32px;
   height: 32px;
@@ -4293,6 +4349,20 @@
   width: 32px;
   height: 32px;
   background-image: url(./src/svg/Filexfer130_32x32_4.svg);
+  display: inline-block;
+}
+
+.Find_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/Find_16x16_4.svg);
+  display: inline-block;
+}
+
+.Find_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/Find_24x24_4.svg);
   display: inline-block;
 }
 
@@ -12731,6 +12801,20 @@
   display: inline-block;
 }
 
+.PrintPreview_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/PrintPreview_16x16_4.svg);
+  display: inline-block;
+}
+
+.PrintPreview_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/PrintPreview_24x24_4.svg);
+  display: inline-block;
+}
+
 .Printer_32x32_4 {
   width: 32px;
   height: 32px;
@@ -17677,6 +17761,20 @@
   width: 32px;
   height: 32px;
   background-image: url(./src/svg/Ulclient1235_32x32_4.svg);
+  display: inline-block;
+}
+
+.Underline_16x16_4 {
+  width: 16px;
+  height: 16px;
+  background-image: url(./src/svg/Underline_16x16_4.svg);
+  display: inline-block;
+}
+
+.Underline_24x24_4 {
+  width: 24px;
+  height: 24px;
+  background-image: url(./src/svg/Underline_24x24_4.svg);
   display: inline-block;
 }
 
