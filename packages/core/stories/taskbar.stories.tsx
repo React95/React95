@@ -196,6 +196,37 @@ export const Simple: StoryObj<typeof TaskBar> = {
   },
 };
 
+export const CloseWithMinimizedWindow: StoryObj<typeof TaskBar> = {
+  render: () => <SimpleDemo />,
+  play: async ({ canvas, userEvent }) => {
+    const open = async (name: string) => {
+      await userEvent.click(canvas.getByRole('button', { name: 'Start' }));
+      await userEvent.click(canvas.getByRole('menuitem', { name }));
+    };
+    const windowButton = (name: string) => canvas.getByRole('button', { name });
+
+    await open('Local Disk (C:)');
+    await open('Windows Explorer');
+
+    const explorer = canvas.getByRole('dialog', { name: 'Windows Explorer' });
+
+    // minimize the last window, then close the other one
+    await userEvent.click(windowButton('Windows Explorer'));
+    await expect(explorer).not.toBeVisible();
+
+    await userEvent.click(windowButton('Local Disk (C:)'));
+    await userEvent.click(canvas.getByRole('button', { name: 'close' }));
+
+    // the minimized window isn't the active one, so one click restores it
+    await expect(explorer).not.toHaveAttribute('aria-current');
+
+    await userEvent.click(windowButton('Windows Explorer'));
+
+    await expect(explorer).toBeVisible();
+    await expect(explorer).toHaveAttribute('aria-current', 'true');
+  },
+};
+
 // a moment with single digits everywhere: 9:07 on 5 January 2026
 const morning = new Date(2026, 0, 5, 9, 7);
 

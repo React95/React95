@@ -14,6 +14,7 @@ export const useModalWindows = () => {
   // React runs while it renders)
   const windowsRef = useRef<ModalWindow[]>([]);
   const activeWindowRef = useRef<string | undefined>(undefined);
+  const minimizedRef = useRef(new Set<string>());
   const { minimize, restore, focus, subscribe } = useModal();
 
   useEffect(() => {
@@ -47,11 +48,15 @@ export const useModalWindows = () => {
       }
     };
 
-    // removing the active window makes the last one left active
+    // removing the active window makes the last one left active, skipping the
+    // minimized ones
     const removeWindow = ({ id }: Pick<Partial<ModalWindow>, 'id'>) => {
       const remaining = windowsRef.current.filter(window => window.id !== id);
-      const lastWindow = remaining.at(-1);
+      const lastWindow = remaining
+        .filter(window => !minimizedRef.current.has(window.id))
+        .at(-1);
 
+      minimizedRef.current.delete(id as string);
       updateWindows(remaining);
 
       if (activeWindowRef.current === id && lastWindow) {
@@ -65,6 +70,12 @@ export const useModalWindows = () => {
       subscribe(ModalEvents.ModalVisibilityChanged, ({ id }) =>
         updateActiveWindow(id),
       ),
+      subscribe(ModalEvents.MinimizeModal, ({ id }) => {
+        minimizedRef.current.add(id as string);
+      }),
+      subscribe(ModalEvents.RestoreModal, ({ id }) => {
+        minimizedRef.current.delete(id as string);
+      }),
     ];
 
     return () => unsubscribes.forEach(unsubscribe => unsubscribe());
